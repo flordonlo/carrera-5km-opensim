@@ -1,0 +1,5 @@
+﻿ensayo;n_marcadores;RMS_medio_mm;RMS_max_mm;error_max_mm;marcador_con_mayor_error;error_medio_de_ese_marcador_mm
+PreRunR_01;37;14.7;16.2;38.2;R.Acromium;33.8
+PreRunR_02;37;14.1;15.6;35.6;R.Acromium;31.5
+PostRunR_01;37;13.8;14.7;31.0;L.Acromium;27.2
+PostRunR_02;37;13.9;14.7;31.6;L.Acromium;28.3

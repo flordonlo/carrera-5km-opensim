@@ -1,0 +1,32 @@
+﻿variable;unidad;pico;PreRunR_01;PreRunR_01_%apoyo;PreRunR_02;PreRunR_02_%apoyo;PostRunR_01;PostRunR_01_%apoyo;PostRunR_02;PostRunR_02_%apoyo;media_PRE;media_POST;dif_POST_menos_PRE
+GRF anteroposterior;F / peso corporal;máx;0.403;75;0.371;78;0.332;75;0.361;74;0.387;0.346;-0.041
+GRF anteroposterior;F / peso corporal;mín;-0.2;4;-0.192;3;-0.307;3;-0.257;17;-0.196;-0.282;-0.086
+GRF vertical;F / peso corporal;máx;2.117;47;2.12;46;2.243;42;2.21;43;2.118;2.227;0.108
+GRF vertical;F / peso corporal;mín;0.043;100;0.037;100;0.038;100;0.033;0;0.04;0.035;-0.005
+GRF mediolateral;F / peso corporal;máx;0.043;8;0.057;4;0.238;3;0.133;3;0.05;0.185;0.135
+GRF mediolateral;F / peso corporal;mín;-0.229;43;-0.24;44;-0.183;17;-0.167;18;-0.235;-0.175;0.059
+Inclinación pélvica (tilt);Ángulo (°);máx;-1.42;24;-1.688;24;-1.603;25;-0.835;23;-1.554;-1.219;0.335
+Inclinación pélvica (tilt);Ángulo (°);mín;-5.322;68;-5.549;71;-4.561;65;-4.52;100;-5.436;-4.541;0.895
+Flexión de cadera;Ángulo (°)  + flexión;máx;34.29;0;36.262;13;36.912;13;37.064;14;35.276;36.988;1.712
+Flexión de cadera;Ángulo (°)  + flexión;mín;-21.576;100;-21.347;100;-16.351;100;-16.738;100;-21.461;-16.545;4.917
+Flexión de rodilla;Ángulo (°)  + flexión;máx;51.467;38;52.448;43;54.739;38;55.923;39;51.957;55.331;3.374
+Flexión de rodilla;Ángulo (°)  + flexión;mín;14.877;100;13.873;100;22.153;100;21.8;100;14.375;21.976;7.601
+Tobillo;Ángulo (°)  + dorsiflexión;máx;42.442;53;41.982;56;40.07;51;40.997;52;42.212;40.533;-1.679
+Tobillo;Ángulo (°)  + dorsiflexión;mín;-17.7;100;-16.715;100;-16.2;100;-16.833;100;-17.207;-16.517;0.691
+Oblicuidad pélvica (list);Ángulo (°);máx;3.77;0;4.145;0;2.43;0;2.775;0;3.957;2.602;-1.355
+Oblicuidad pélvica (list);Ángulo (°);mín;-5.548;80;-6.61;60;-7.773;72;-6.575;57;-6.079;-7.174;-1.095
+Rotación pélvica;Ángulo (°);máx;-14.469;13;-6.734;0;-5.426;4;-2.088;6;-10.601;-3.757;6.844
+Rotación pélvica;Ángulo (°);mín;-21.044;72;-14.096;71;-10.501;75;-10.904;87;-17.57;-10.702;6.868
+Aducción de cadera;Ángulo (°)  + aducción;máx;5.631;59;7.724;62;12.485;63;12.142;62;6.677;12.314;5.636
+Aducción de cadera;Ángulo (°)  + aducción;mín;-3.71;0;-7.052;0;-3.454;0;-5.138;0;-5.381;-4.296;1.085
+Rotación de cadera;Ángulo (°)  + interna;máx;6.661;76;4.872;78;7.755;78;7.537;76;5.767;7.646;1.879
+Rotación de cadera;Ángulo (°)  + interna;mín;-5.137;100;-6.511;0;-5.889;32;-7.919;0;-5.824;-6.904;-1.08
+Momento de cadera;N·m/kg  + flexor;máx;0.669;90;0.69;83;0.621;88;0.574;80;0.679;0.598;-0.082
+Momento de cadera;N·m/kg  + flexor;mín;-1.232;5;-1.942;3;-1.954;2;-2.741;3;-1.587;-2.347;-0.761
+Momento de rodilla;N·m/kg  + extensor;máx;2.483;40;2.527;40;2.594;36;2.62;36;2.505;2.607;0.102
+Momento de rodilla;N·m/kg  + extensor;mín;0.011;6;-0.254;2;-0.027;100;-0.057;100;-0.121;-0.042;0.079
+Momento de tobillo;N·m/kg  + flexor plantar;máx;2.134;54;1.972;60;2.625;55;2.629;56;2.053;2.627;0.574
+Momento de tobillo;N·m/kg  + flexor plantar;mín;-0.336;3;-0.376;3;-0.355;2;-0.28;5;-0.356;-0.317;0.038
+Momento aductor de cadera;N·m/kg  + aductor;máx;0.096;90;0.195;4;0.416;6;0.186;10;0.145;0.301;0.155
+Momento aductor de cadera;N·m/kg  + aductor;mín;-1.215;44;-1.384;45;-1.53;42;-1.437;51;-1.299;-1.484;-0.184
+Duración del apoyo;s;-;0.248;;0.269;;0.263;;0.274;;0.258;0.268;0.01

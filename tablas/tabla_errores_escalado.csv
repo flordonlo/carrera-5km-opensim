@@ -1,0 +1,3 @@
+﻿etapa;estatica;total_squared_error_m2;RMS_mm;max_mm;marcador_max;nota
+Escalado PRE (subject01);S01_PreStatic.trc (0,5-1,5 s);0.1225;57.5;133.7;R.Shank.Front;error de la IK estatica antes de reubicar los marcadores
+Colocacion de marcadores POST (subject01_POST);S01_PostStatic.trc (0,5-1,5 s);0.1165;56.1;145.2;L.Shank.Front;error de la IK estatica antes de reubicar los marcadores

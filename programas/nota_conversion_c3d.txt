@@ -1,0 +1,30 @@
+TP2 - Conversión de los archivos .c3d a .trc y .mot
+====================================================
+
+Los registros originales (02_Simulacion01_Datos/*.c3d) se tradujeron a los formatos de OpenSim con dos herramientas:
+
+1) Trayectorias de marcadores (.trc)
+   Programa: Mokka.
+   Pasos: abrir el .c3d en Mokka -> File -> Export -> Motion Analysis Corp. -> TRC file...
+   Resultado: un .trc por registro (37 marcadores etiquetados, 200 Hz, en mm).
+
+2) Fuerzas de reacción del suelo (.mot)
+   Programa: OpenSim 4.6, ventana ScriptingShell.
+   Se ejecutó un bloque de código Python que usa C3DFileAdapter (API de OpenSim) para leer el .c3d
+   y exportar, a 1000 Hz, las tres componentes de la fuerza (ground_force_1_vx, vy, vz), el punto de
+   aplicación o centro de presión (ground_force_1_px, py, pz) y los momentos (ground_torque_1_x, y, z).
+   Las muestras con fuerza vertical menor a 20 N se pusieron en cero.
+   El código se ejecutó directamente en la ScriptingShell y no se guardó como archivo .py aparte.
+
+3) Correcciones posteriores (carpeta "corregidos", archivos usados en las simulaciones)
+   - Rotación de ejes del laboratorio (Z vertical) al sistema de OpenSim (Y vertical):
+       X OpenSim = Y laboratorio
+       Y OpenSim = Z laboratorio
+       Z OpenSim = X laboratorio
+     aplicada a marcadores y fuerzas, de modo que X queda en la dirección de avance, Y vertical y Z mediolateral.
+   - Eliminación del marcador sin etiquetar "*37", reconstruido de forma espuria por el sistema óptico.
+   - Cada ensayo comienza en t = 0, con marcadores y fuerzas alineados en el mismo eje de tiempo.
+
+4) Cargas externas
+   Para cada ensayo se armó cargas_externas_..._corregido.xml, que aplica la fuerza del .mot sobre el
+   calcáneo derecho (calcn_r), expresada en el sistema global (ground).
